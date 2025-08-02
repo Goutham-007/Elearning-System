@@ -55,26 +55,21 @@ backend (Spring Boot App)
 
 frontend (React js)
 
- API Endpoints – E-Learning System
-🔐 Auth Endpoints (/api/auth)
-Method	Endpoint	Description	Access
-POST	/register	Register a new user	Public
-POST	/login	Authenticate user & get JWT	Public
+API Endpoints
 
-🎓 Student Endpoints (/api/student)
-Method	Endpoint	Description	Access
-GET	/courses	View all courses	STUDENT
-POST	/courses/{id}/enroll	Enroll in a course	STUDENT
-GET	/mycourses	View enrolled courses	STUDENT
-GET	/courses/{id}/lessons	Get lessons for a specific enrolled course	STUDENT
-
-🛠️ Admin Endpoints (/api/admin)
-Method	Endpoint	Description	Access
-POST	/courses	Add a new course	ADMIN
-PUT	/courses/{id}	Update an existing course	ADMIN
-DELETE	/courses/{id}	Delete a course	ADMIN
-GET	/courses	View all courses	ADMIN
-POST	/courses/{id}/lessons	Add a lesson to a course	ADMIN
+| Method | Endpoint                                 | Description                                 | Access   |
+|--------|------------------------------------------|---------------------------------------------|----------|
+| POST   | `/api/auth/register`                     | Register a new user                         | Public   |
+| POST   | `/api/auth/login`                        | Login and get JWT token                     | Public   |
+| GET    | `/api/student/courses`                   | View all available courses                  | STUDENT  |
+| POST   | `/api/student/courses/{id}/enroll`       | Enroll in a course                          | STUDENT  |
+| GET    | `/api/student/mycourses`                 | View student’s enrolled courses             | STUDENT  |
+| GET    | `/api/student/courses/{id}/lessons`      | Get lessons for an enrolled course          | STUDENT  |
+| POST   | `/api/admin/courses`                     | Add a new course                            | ADMIN    |
+| PUT    | `/api/admin/courses/{id}`                | Update an existing course                   | ADMIN    |
+| DELETE | `/api/admin/courses/{id}`                | Delete a course                             | ADMIN    |
+| GET    | `/api/admin/courses`                     | View all courses (admin view)               | ADMIN    |
+| POST   | `/api/admin/courses/{id}/lessons`        | Add a lesson to a specific course           | ADMIN    |
 
 
 Snapshots
