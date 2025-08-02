@@ -1,0 +1,14 @@
+# Java / Spring Boot
+target/
+*.log
+*.class
+*.jar
+*.war
+*.db
+
+# IDE & OS files
+*.iml
+.DS_Store
+
+# Secrets
+application.properties
