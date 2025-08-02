@@ -55,6 +55,28 @@ backend (Spring Boot App)
 
 frontend (React js)
 
+ API Endpoints – E-Learning System
+🔐 Auth Endpoints (/api/auth)
+Method	Endpoint	Description	Access
+POST	/register	Register a new user	Public
+POST	/login	Authenticate user & get JWT	Public
+
+🎓 Student Endpoints (/api/student)
+Method	Endpoint	Description	Access
+GET	/courses	View all courses	STUDENT
+POST	/courses/{id}/enroll	Enroll in a course	STUDENT
+GET	/mycourses	View enrolled courses	STUDENT
+GET	/courses/{id}/lessons	Get lessons for a specific enrolled course	STUDENT
+
+🛠️ Admin Endpoints (/api/admin)
+Method	Endpoint	Description	Access
+POST	/courses	Add a new course	ADMIN
+PUT	/courses/{id}	Update an existing course	ADMIN
+DELETE	/courses/{id}	Delete a course	ADMIN
+GET	/courses	View all courses	ADMIN
+POST	/courses/{id}/lessons	Add a lesson to a course	ADMIN
+
+
 Snapshots
 
 Home Page
